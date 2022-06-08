@@ -1,5 +1,7 @@
-Kao okruzenje za izradu projekta koriscen je **Visual Studio 2022**.
-
+Kao okruzenja za izradu projekta korisceni software-i su:
+1.  **Visual Studio 2022**.
+2. **Sql Server Management Studio**
+3. **Postman**
 ***
 
 Koriceni NuGet paketi:
@@ -15,8 +17,6 @@ Koriceni NuGet paketi:
 * Faker
 * JWT bearer
 * Swashbuckle
-* Postman
-* Sql Server Management Studio
 
 Odnosno samo oni NuGet-i koji su radjeni u sklopu predmeta.
 
