@@ -17,6 +17,7 @@ Koriceni NuGet paketi:
 * Swashbuckle
 * Postman
 * Sql Server Management Studio
+
 Odnosno samo oni NuGet-i koji su radjeni u sklopu predmeta.
 
 
