@@ -1,10 +1,10 @@
-### Okruzenja za izradu projekta:
+### Okruzenja za izradu projekta
 1.  **Visual Studio 2022**.
 2. **Sql Server Management Studio**
 3. **Postman**
 ***
 
-### NuGet paketi:
+### NuGet paketi
 * EntityFrameworkCore
 * FluentAssertions
 * xUnit
