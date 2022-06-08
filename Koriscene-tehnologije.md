@@ -15,6 +15,7 @@ Koriceni NuGet paketi:
 * Faker
 * JWT bearer
 * Swashbuckle
+
 Odnosno samo oni NuGet-i koji su radjeni u sklopu predmeta.
 
 
