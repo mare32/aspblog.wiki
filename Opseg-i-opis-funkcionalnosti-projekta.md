@@ -9,3 +9,37 @@
 * Upload slike
 * Belezenje aktivnosti korisnika
 * Vracanje odgovarajucih http response kodova
+
+### Detaljnije o funkcionalnostima projekta
+
+Token
+
+User funkcionalnosti
+
+BlogPost Funkcionalnosti
+
+Comment
+
+Vote
+
+Role
+
+Admin 
+
+BlogPostImages
+
+BlogPostCategories
+
+Categories
+
+Images
+
+InitialData
+
+Register
+
+UseCaseLogs
+
+UseCases
+
+UserUseCases
