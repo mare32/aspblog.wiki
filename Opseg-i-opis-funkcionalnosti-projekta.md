@@ -14,5 +14,6 @@
 Preporucujem da se testira u Swagger-u
 ### Token
 Generisanje JWT tokena, kredencijali admina su email: admin@gmail.com sifra: lozinka
+Nakon sto se token dobije, kliknuti na bilo koji otkljucani katanac ili na dugme Authorize na vrhu strane i upisati: Bearer tokenZaAutorizaciju
 
 Ostale funkcionalnosti su opisane u swagger-u
