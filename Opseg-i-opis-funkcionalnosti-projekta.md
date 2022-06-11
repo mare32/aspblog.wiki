@@ -4,8 +4,8 @@
 * Bacanje specificnog izuzetka na svim potrebnim mestima
 * Kompletna Swagger Specifikacija
 * CodeFirst pristup bazi
-* Slanje mejla smtp-om (trenutno onemoguceno zbog google-a)
-* Pretrazivanje i paginacija nekih entiteta
+* Slanje mejla smtp-om
+* Pretrazivanje i paginacija vecine entiteta
 * Upload slike
 * Belezenje aktivnosti korisnika
-* Promisljeno vracanje odgovarajucih http response kodova
+* Vracanje odgovarajucih http response kodova
