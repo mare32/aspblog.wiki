@@ -1,4 +1,4 @@
-## ### Opseg karakteristika koje projekat pokriva
+## Opseg karakteristika koje projekat pokriva
 * Validacija bitnih promena u bazi
 * Autorizacija JW Tokenima
 * Bacanje specificnog izuzetka na svim potrebnim mestima
@@ -10,36 +10,37 @@
 * Belezenje aktivnosti korisnika
 * Vracanje odgovarajucih http response kodova
 
-## ### Detaljnije o funkcionalnostima projekta
+## Detaljnije o funkcionalnostima projekta
 
 ### Token
-nesto nesto
+LoremIpsum
 ### User funkcionalnosti
-stone stone
+LoremIpsum
 ### BlogPost Funkcionalnosti
-
+LoremIpsum
 ### Comment
-
+LoremIpsum
 ### Vote
-
+LoremIpsum
 ### Role
-
+LoremIpsum
 ### Admin 
-
+LoremIpsum
 ### BlogPostImages
-
+LoremIpsum
 ### BlogPostCategories
-
+LoremIpsum
 ### Categories
-
+LoremIpsum
 ### Images
-
+LoremIpsum
 ### InitialData
-
+LoremIpsum
 ### Register
-
+LoremIpsum
 ### UseCaseLogs
-
+LoremIpsum
 ### UseCases
-
+LoremIpsum
 ### UserUseCases
+LoremIpsum
