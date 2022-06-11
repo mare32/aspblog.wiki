@@ -11,36 +11,8 @@
 * Vracanje odgovarajucih http response kodova
 
 ## Detaljnije o funkcionalnostima projekta
-
+Preporucujem da se testira u Swagger-u
 ### Token
-LoremIpsum
-### User funkcionalnosti
-LoremIpsum
-### BlogPost Funkcionalnosti
-LoremIpsum
-### Comment
-LoremIpsum
-### Vote
-LoremIpsum
-### Role
-LoremIpsum
-### Admin 
-LoremIpsum
-### BlogPostImages
-LoremIpsum
-### BlogPostCategories
-LoremIpsum
-### Categories
-LoremIpsum
-### Images
-LoremIpsum
-### InitialData
-LoremIpsum
-### Register
-LoremIpsum
-### UseCaseLogs
-LoremIpsum
-### UseCases
-LoremIpsum
-### UserUseCases
-LoremIpsum
+Generisanje JWT tokena, kredencijali admina su email: admin@gmail.com sifra: lozinka
+
+Ostale funkcionalnosti su opisane u swagger-u
